@@ -48,6 +48,16 @@ h1 {
   line-height: 1.2;
 }
 
+.names {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.names li + li { margin-top: 0.25rem; }
+
 code {
   padding: 0.1em 0.35em;
   border-radius: 4px;
